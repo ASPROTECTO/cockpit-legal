@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Cockpit</title>
+  <style>
+    body { max-width: 42rem; margin: 4rem auto; padding: 0 1.25rem; font: 1rem/1.65 system-ui, sans-serif; color: #242424; background: #fff; }
+    h1, h2 { line-height: 1.2; }
+    h2 { margin-top: 2rem; font-size: 1.2rem; }
+    a { color: #245786; text-underline-offset: .2em; }
+    code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: 8 December 2026</p>
+    <p>Cockpit is a personal task management tool for one person, running only on their own Mac. It has no user accounts, sign-up or public service.</p>
+
+    <h2>Google Calendar access</h2>
+    <p>Cockpit requests these Google permissions:</p>
+    <ul>
+      <li><code>calendar.events</code>: to read events from calendars you choose for the daily view and to schedule tasks in your primary calendar.</li>
+      <li><code>calendar.calendarlist.readonly</code>: to list your calendars so you can choose which ones to display.</li>
+    </ul>
+    <p>Although the events permission allows broader access, Cockpit creates, updates and deletes only its own marked events in your primary calendar. These events are set to private. Cockpit does not modify or delete events it did not create.</p>
+
+    <h2>Storage and sharing</h2>
+    <p>Cockpit stores its task data and synchronization settings in a local database on your Mac. Calendar data is processed locally. The refresh token and OAuth client secret are stored in macOS Keychain; access tokens are held only in memory.</p>
+    <p>When you schedule a task, Cockpit sends its title, scheduled times, status indicator, color, local task link and synchronization identifiers to Google Calendar. Task notes and project details are not sent. The resulting events are stored in your Google account.</p>
+    <p>Apart from the direct exchange with Google needed for authorization and calendar synchronization, Cockpit sends no data to third parties. There is no remote Cockpit server. Cockpit uses no advertising, analytics or trackers, does not sell data, and does not use it to train models.</p>
+
+    <h2>Disconnecting</h2>
+    <p>You can revoke access using the <strong>Disconnect</strong> button in Cockpit's settings or through <a href="https://myaccount.google.com/permissions">your Google account permissions</a>. Disconnecting keeps your local tasks. Events Cockpit created stay in Google Calendar unless you choose to remove them when disconnecting.</p>
+
+    <h2>Limited Use</h2>
+    <p>Cockpit's use and transfer of information received from Google APIs complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+    <p><a href="index.html">Back to Cockpit</a></p>
+  </main>
+</body>
+</html>
